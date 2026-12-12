@@ -1,46 +1,50 @@
-### Jitan Gupta
+# Hi, I'm Jitan Gupta
 
-AI adoption practitioner. Building agent-safety tooling and Claude Code workflows. 10 years platform engineering background.
+**Platform engineer for cloud, Kubernetes and AI.** Based in Mumbai, India, working remotely with teams worldwide.
 
-**Current focus:**
-- AI agent safety and guardrails (file-safety-guard, MCP tooling)
-- Claude Code workflows and the Cowork ecosystem
-- Teaching engineers practical AI adoption - YouTube (@jitangupta) and team workshops
+I move SaaS platforms to Kubernetes without downtime, set up observability that people trust, and build AI on top of the platform. Eleven years of production software: mostly .NET full stack, then Kubernetes, Azure and platform engineering.
+
+[Website](https://jitangupta.com) · [Services](https://jitangupta.com/services/) · [Case studies](https://jitangupta.com/case-studies/) · [YouTube](https://www.youtube.com/@jitangupta) · [LinkedIn](https://www.linkedin.com/in/jitangupta/) · hi@jitangupta.com
+
+<!-- Optional, if you are still looking: -->
+<!-- **Open to full-time remote platform engineering roles.** -->
+
+## What I work on
+
+- **Kubernetes migration.** VMs to AKS, EKS or OKE, with the rollback path planned before the cutover.
+- **Observability.** Grafana, Loki and Mimir, with alerts tuned until each one means someone should act.
+- **AI on your platform.** RAG pipelines, MCP servers and agents running on your own cloud.
+
+## Production work
+
+| Case study | What happened |
+|---|---|
+| [Zero-downtime migration to AKS for 400+ tenants](https://jitangupta.com/case-studies/multi-tenant-aks-migration/) | 14 microservices moved from Azure VMs to AKS. Zero downtime per tenant. Tenant onboarding cut from weeks to 30 minutes. |
+| [Regional observability hubs on AKS](https://jitangupta.com/case-studies/regional-observability-hubs-aks/) | One hub per region under data residency rules, with Prometheus agent mode, Fluent Bit, Mimir, Loki and Grafana. Weekly production alerts down more than 90%. |
+| [First weeks of Kubernetes in production](https://jitangupta.com/case-studies/first-weeks-kubernetes-production-aks/) | What broke under AKS node patching and what fixed it: init containers, Pod Disruption Budgets, topology spread. Alerts went from about 270 in week one to 6-25 a week. |
+| [Custom ASP.NET Identity migration](https://jitangupta.com/case-studies/user-management-migration/) | Off the deprecated Membership framework. 50K+ daily authentications, no forced password resets, no data lost. |
+| [AI release orchestration (homelab POC)](https://jitangupta.com/case-studies/probabilistic-deployment-orchestration/) | RAG pipeline with Azure OpenAI and Qdrant that decides which tenants need a release. Built on modeled data, not in production. |
+
+## Open source
+
+- [PromptMate](https://jitangupta.com/promptmate/): Chrome extension with a prompt library sidebar for ChatGPT, Claude, DeepSeek and Kimi.
+- [Agent QA Harness](https://github.com/jitangupta/agent-qa-harness): template for using AI agents as browser QA operators.
+- [cb-mcp-server](https://github.com/jitangupta/cb-mcp-server): MCP server connecting Content Board to Claude.
+- [File Safety Guard](https://github.com/jitangupta/file-safety-guard): Claude Code plugin that blocks accidental file deletes and overwrites.
+- [Content Board](https://github.com/jitangupta/content-board): YouTube content management PWA (React, Firebase).
+- [jitangupta.com](https://github.com/jitangupta/jitangupta-site): my site, built with Astro and Tailwind CSS.
+
+## Stack
+
+Kubernetes (AKS) · Helm · ArgoCD · Istio · Terraform · Prometheus · Grafana · Loki · Mimir · Fluent Bit · Azure · .NET · TypeScript · Python · MCP
+
+## Writing and video
+
+- [Production-Safe AI Code: a 5-Check framework before you ship](https://jitangupta.com/writing/production-safe-ai-code/)
+- [Evals and golden sets: notes from building my first eval harness](https://jitangupta.com/writing/evals-and-golden-sets/)
+- [The IDE is escaping the codebase](https://jitangupta.com/writing/the-ide-is-escaping-the-codebase/)
+- [YouTube](https://www.youtube.com/@jitangupta): tutorials in Hinglish on AI tools, Kubernetes and cloud engineering.
 
 ---
 
-### Featured Projects
-
-#### [PromptMate](https://github.com/jitangupta/PromptMate) — [Chrome Web Store](https://chromewebstore.google.com/detail/promptmate/oknglgpcglngpaobpjndcaaljdchmgai)
-Chrome extension that injects a prompt-management sidebar into ChatGPT, Claude, DeepSeek, and Kimi. Compose prompts from a reusable body with tone and output format presets, then insert in one click — no backend server. Tested with an [agent-operated QA harness](https://github.com/jitangupta/promptmate-agent-qa-harness) across all four platforms.
-
-`JavaScript` `Chrome Extension` `Google Drive API`
-
-#### [Agent QA Harness](https://github.com/jitangupta/agent-qa-harness)
-File-based QA harness that lets AI agents test any project in real browser sessions — no test code required. The agent reads a structured runbook, asks 6 questions about your product, generates test cases, runs them, and delivers a development handoff with bugs and UX observations. The [PromptMate Agent QA Harness](https://github.com/jitangupta/promptmate-agent-qa-harness) — 86 test cases across 18 categories — is the worked example in production use.
-
-`Claude Code` `Codex` `Agent QA` `Browser Testing`
-
-#### [File Safety Guard](https://github.com/jitangupta/file-safety-guard)
-Plugin for Claude Code and Cowork that prevents accidental file deletion, overwrites, and destructive operations. Adds automatic timestamped backups, dry-run planning with approval gates, activity logging, and bulk operation approval — so AI agents can't silently destroy your files.
-
-`Claude Code Plugin` `Cowork` `Agent Safety`
-
-#### [Content Board](https://github.com/jitangupta/content-board)
-Personal YouTube content management app that tracks video ideas through a 9-stage lifecycle — from Draft to Published. Features drag-and-drop reordering, production planning, learning capture, feedback collection, and PWA support. Built entirely with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) as a demonstration of AI-assisted engineering with strict architecture and type safety.
-
-`React 19` `TypeScript` `Firebase` `Tailwind CSS 4` `PWA` `Claude Code`
-
-#### [Cowork Boilerplate](https://github.com/jitangupta/cowork-boilerplate)
-A folder-based workflow engine for Claude Cowork — define your process once in config and instruction files, then run it on demand or on schedule. Works for content pipelines, research workflows, report generation, and any repeatable process. Includes battle-tested examples for YouTube content production and daily community scouting.
-
-`Claude Cowork` `Workflow Automation` `CLAUDE.md`
-
-#### [AI Release Orchestration](https://github.com/jitangupta/ai-release-orchestration)
-Intelligent recommendation engine that uses **RAG and probabilistic reasoning** to determine which tenants in a multi-tenant SaaS platform should upgrade to a new release. Analyzes release content against tenant profiles and generates per-tenant recommendations (MUST / SHOULD / SKIP) with auditable reasoning.
-
-`C#` `.NET 8` `Azure OpenAI` `Qdrant` `Docker` `RAG`
-
----
-
-📫 [jitangupta.com](https://jitangupta.com) | YouTube [@jitangupta](https://youtube.com/@jitangupta) | LinkedIn [in/jitangupta](https://linkedin.com/in/jitangupta)
+Moving a platform to Kubernetes, or fixing noisy alerts? [Tell me about it](https://jitangupta.com/contact/).
